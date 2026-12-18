@@ -1,0 +1,9 @@
+[
+  {"chain": "tron", "address": "TWS1onJnNTg8tJHomceqxBxTsUB1DHh7PV", "from": null, "to": "2026-08-18", "evidence": "pays out TRX and USDT in matched swaps"},
+  {"chain": "ethereum", "address": "0xeba88149813bec1cccccfdb0dacefaaa5de94cb1", "from": null, "to": "2026-08-10", "evidence": "collects ETH from one-time deposit addresses in matched swaps"},
+  {"chain": "ethereum", "address": "0xdd3d72c53ff982ff59853da71158bf1538b3ceee", "from": null, "to": "2026-08-10", "evidence": "collects and pays out ERC-20 tokens"},
+  {"chain": "polygon", "address": "0x3a0d24d59af3a3444dc6ef12cdb0c6e38c985288", "from": null, "to": "2026-07-16", "evidence": "collects and pays out POL in matched swaps"},
+  {"chain": "tron", "address": "TSBHPFbPUUntP8d3mZ4KzdCNJnFJDsDGCq", "from": "2026-08-18", "to": null, "evidence": "find_wallets.py: replaced TWS1onJnNTg8tJHomceqxBxTsUB1DHh7PV; confirmed by same-address swaps"},
+  {"chain": "ethereum", "address": "0x64cdaa89629fe003eaa31b480d8b63372d109a53", "from": "2026-08-10", "to": null, "evidence": "find_wallets.py: replacement wallet, ERC-20 tokens"},
+  {"chain": "ethereum", "address": "0x3f3ee0a9cac2d01db44001eca3e8382fbe40207b", "from": "2026-08-10", "to": null, "evidence": "find_wallets.py: replacement wallet, native ETH"}
+]
