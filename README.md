@@ -82,6 +82,8 @@ python3 find_wallets.py --add tron <address> --from 2026-08-18 --evidence "why"
 
 The finder only suggests candidates, judging by how they collect and pay out and how they connect to known wallets. Nothing enters `wallets.json` without `--add`.
 
+**Where the attributions come from:** two wallets are publicly labelled as ChangeNOW on Arkham ([TRON](https://arkm.com/explorer/address/TWS1onJnNTg8tJHomceqxBxTsUB1DHh7PV), [Ethereum](https://arkm.com/explorer/address/0xdd3d72c53ff982ff59853da71158bf1538b3ceee)). The others were derived from them on-chain. The reason for each is in `wallets.json`.
+
 ## Options
 
 | `demix.py` option | Default | Meaning |
@@ -112,7 +114,7 @@ The tests need neither keys nor network access.
 
 ## Disclaimer
 
-This project is not affiliated with ChangeNOW, Etherscan, TronGrid or Chainalysis. Wallet attributions come from on-chain behaviour and may be wrong. Follow the law and respect privacy when you use the results.
+This project is not affiliated with ChangeNOW, Etherscan, TronGrid or Chainalysis. Wallet attributions come from public labels and on-chain behaviour and may be wrong. Follow the law and respect privacy when you use the results.
 
 ## License
 
