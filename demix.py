@@ -178,7 +178,7 @@ def candidates(events, forward, chains, before, after):
         event.setdefault("candidates", [])
         event.setdefault("random", 0.0)
         if not found:
-            print(f"! {chain}: no ChangeNOW transfers around {utc(event["ts"])}", file=sys.stderr)
+            print(f"! {chain}: no ChangeNOW transfers around {utc(event['ts'])}", file=sys.stderr)
             continue
         moment, times, rates = event["ts"], [t["ts"] for t in found], {}
 
